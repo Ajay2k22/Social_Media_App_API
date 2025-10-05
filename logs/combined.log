@@ -1,0 +1,85 @@
+{"level":"info","message":"Response :-[object Object]","service":"ecommerce-api","timestamp":"2025-09-19 00:46:33"}
+{"level":"info","message":"getPostById Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 00:47:38"}
+{"level":"info","message":"getPostById Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 00:48:09"}
+{"level":"info","message":"getPostById Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 00:48:10"}
+{"level":"info","message":"getPostById Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 00:50:12"}
+{"level":"info","message":"getPostById Response :-[object Object]","service":"ecommerce-api","timestamp":"2025-09-19 00:50:12"}
+{"level":"info","message":"getPostById Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 00:50:22"}
+{"level":"info","message":"getPostById Response :-[object Object]","service":"ecommerce-api","timestamp":"2025-09-19 00:50:22"}
+{"level":"info","message":"getPostById Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 00:50:35"}
+{"level":"info","message":"getPostById Response :-[object Object]","service":"ecommerce-api","timestamp":"2025-09-19 00:50:35"}
+{"level":"info","message":"getPostsByUser userId :-2","service":"ecommerce-api","timestamp":"2025-09-19 00:56:21"}
+{"level":"info","message":"getPostsByUser userId :-2","service":"ecommerce-api","timestamp":"2025-09-19 00:56:48"}
+{"level":"info","message":"getPostsByUser userId :-2","service":"ecommerce-api","timestamp":"2025-09-19 01:01:17"}
+{"level":"info","message":"getPostsByUser userId :-2","service":"ecommerce-api","timestamp":"2025-09-19 01:01:28"}
+{"level":"info","message":"getPostsByUser Response  :-","service":"ecommerce-api","timestamp":"2025-09-19 01:01:35"}
+{"level":"info","message":"getPostsByUser userId :-2","service":"ecommerce-api","timestamp":"2025-09-19 01:01:59"}
+{"level":"info","message":"getPostsByUser userId :-2","service":"ecommerce-api","timestamp":"2025-09-19 01:02:52"}
+{"level":"info","message":"getPostsByUser Response  :-[object Object]","service":"ecommerce-api","timestamp":"2025-09-19 01:02:52"}
+{"level":"info","message":"deletePost Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 01:04:01"}
+{"level":"info","message":"deletePost Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 01:04:39"}
+{"level":"info","message":"deletePost Id :-1","service":"ecommerce-api","timestamp":"2025-09-19 01:05:30"}
+{"level":"info","message":"deletePost, Post Deleted Successfully","service":"ecommerce-api","timestamp":"2025-09-19 01:05:32"}
+{"level":"info","message":"getLikesByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 01:07:35"}
+{"level":"info","message":"getLikesByPost Response :- ","service":"ecommerce-api","timestamp":"2025-09-19 01:07:35"}
+{"level":"info","message":"getLikesByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 01:07:45"}
+{"level":"info","message":"getLikesByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 01:08:29"}
+{"level":"info","message":"getLikesByPost Response :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 01:08:34"}
+{"level":"info","message":"toggleLike postId :- undefined userId = 2","service":"ecommerce-api","timestamp":"2025-09-19 01:09:16"}
+{"level":"info","message":"toggleLike postId :- undefined userId = 2","service":"ecommerce-api","timestamp":"2025-09-19 01:09:32"}
+{"level":"info","message":"toggleLike postId :- 1 userId = 2","service":"ecommerce-api","timestamp":"2025-09-19 01:09:56"}
+{"level":"info","message":"toggleLike postId :- 1 userId = 1","service":"ecommerce-api","timestamp":"2025-09-19 01:11:39"}
+{"level":"info","message":"getCommentsByPost postId :- 2","service":"ecommerce-api","timestamp":"2025-09-19 11:53:16"}
+{"level":"info","message":"getCommentsByPost postComments :- ","service":"ecommerce-api","timestamp":"2025-09-19 11:53:29"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 11:54:00"}
+{"level":"info","message":"getCommentsByPost postComments :- ","service":"ecommerce-api","timestamp":"2025-09-19 11:54:00"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 11:54:05"}
+{"level":"info","message":"getCommentsByPost postComments :- ","service":"ecommerce-api","timestamp":"2025-09-19 11:54:05"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 11:54:14"}
+{"level":"info","message":"getCommentsByPost postComments :- ","service":"ecommerce-api","timestamp":"2025-09-19 11:54:14"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 11:54:30"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 11:55:25"}
+{"level":"info","message":"getCommentsByPost postComments :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 11:55:31"}
+{"level":"info","message":"addComment postId :- 2, userId :- 1, content :- This is post-2","service":"ecommerce-api","timestamp":"2025-09-19 12:02:24"}
+{"level":"info","message":"addComment Response :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:02:24"}
+{"level":"info","message":"getCommentsByPost postId :- 2","service":"ecommerce-api","timestamp":"2025-09-19 12:02:34"}
+{"level":"info","message":"getCommentsByPost postComments :- ","service":"ecommerce-api","timestamp":"2025-09-19 12:02:34"}
+{"level":"info","message":"addComment postId :- 2, userId :- 1, content :- This is post-2","service":"ecommerce-api","timestamp":"2025-09-19 12:03:17"}
+{"level":"info","message":"addComment postId :- 2, userId :- 1, content :- This is post-2","service":"ecommerce-api","timestamp":"2025-09-19 12:04:39"}
+{"level":"info","message":"addComment postId :- 2, userId :- 1, content :- This is post-2","service":"ecommerce-api","timestamp":"2025-09-19 12:05:20"}
+{"level":"info","message":"addComment Response :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:05:39"}
+{"level":"info","message":"addComment postId :- 0, userId :- 1, content :- This is post-2","service":"ecommerce-api","timestamp":"2025-09-19 12:05:45"}
+{"level":"info","message":"addComment Response :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:06:03"}
+{"level":"info","message":"addComment postId :- 2, userId :- 1, content :- This is post-2","service":"ecommerce-api","timestamp":"2025-09-19 12:06:19"}
+{"level":"info","message":"addComment Response :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:06:23"}
+{"level":"info","message":"getCommentsByPost postId :- 0","service":"ecommerce-api","timestamp":"2025-09-19 12:06:32"}
+{"level":"info","message":"getCommentsByPost postComments :- ","service":"ecommerce-api","timestamp":"2025-09-19 12:06:32"}
+{"level":"info","message":"getCommentsByPost postId :- 2","service":"ecommerce-api","timestamp":"2025-09-19 12:06:46"}
+{"level":"info","message":"getCommentsByPost postComments :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:06:46"}
+{"level":"info","message":"deleteComment commentId :- 0","service":"ecommerce-api","timestamp":"2025-09-19 12:08:00"}
+{"level":"info","message":"deleteComment commentId :- 0","service":"ecommerce-api","timestamp":"2025-09-19 12:08:51"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 12:09:31"}
+{"level":"info","message":"getCommentsByPost postComments :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:09:31"}
+{"level":"info","message":"deleteComment commentId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 12:09:42"}
+{"level":"info","message":"updateComment commentId :- 1 and content :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:12:40"}
+{"level":"info","message":"updateComment commentId :- 1 and content :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:12:47"}
+{"level":"info","message":"updateComment Updated Successfully","service":"ecommerce-api","timestamp":"2025-09-19 12:12:47"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 12:12:54"}
+{"level":"info","message":"getCommentsByPost postComments :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:12:54"}
+{"level":"info","message":"updateComment commentId :- 1 and content :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:13:20"}
+{"level":"info","message":"updateComment Updated Successfully","service":"ecommerce-api","timestamp":"2025-09-19 12:13:20"}
+{"level":"info","message":"updateComment commentId :- 1 and content :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:13:28"}
+{"level":"info","message":"updateComment commentId :- 1 and content :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:14:04"}
+{"level":"info","message":"updateComment Updated Successfully","service":"ecommerce-api","timestamp":"2025-09-19 12:14:34"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 12:14:38"}
+{"level":"info","message":"getCommentsByPost postComments :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:14:38"}
+{"level":"info","message":"updateComment commentId :- 1 and content :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:14:54"}
+{"level":"info","message":"updateComment commentId :- 1 and content :- This is updated","service":"ecommerce-api","timestamp":"2025-09-19 12:15:46"}
+{"level":"info","message":"updateComment Updated Successfully","service":"ecommerce-api","timestamp":"2025-09-19 12:15:53"}
+{"level":"info","message":"getCommentsByPost postId :- 1","service":"ecommerce-api","timestamp":"2025-09-19 12:15:57"}
+{"level":"info","message":"getCommentsByPost postComments :- [object Object]","service":"ecommerce-api","timestamp":"2025-09-19 12:15:57"}
+{"level":"info","message":"Response :-[object Object]","service":"social-media-application-api","timestamp":"2025-09-19 15:27:29"}
+{"level":"info","message":"getPostById Id :-1","service":"social-media-application-api","timestamp":"2025-09-19 15:27:40"}
+{"level":"info","message":"getPostById Response :-[object Object]","service":"social-media-application-api","timestamp":"2025-09-19 15:27:40"}
+{"level":"info","message":"getPostsByUser userId :-1","service":"social-media-application-api","timestamp":"2025-09-19 15:28:50"}
+{"level":"info","message":"getPostsByUser Response  :-","service":"social-media-application-api","timestamp":"2025-09-19 15:28:50"}
